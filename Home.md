@@ -100,3 +100,6 @@ Upload the bitstream into the FPGA with this command:
 ```
 $ apio upload
 ```
+
+# Platformio
+
