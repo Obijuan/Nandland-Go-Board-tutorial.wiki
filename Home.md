@@ -103,6 +103,17 @@ $ apio upload
 
 # Platformio
 
+* Install platformio:
+
 ```
 $ sudo pip install -U platformio
 ```
+* Install platformio-fpga
+TODO
+
+* Configure platformio
+
+```
+$ pio platforms install lattice_ice40
+```
+
