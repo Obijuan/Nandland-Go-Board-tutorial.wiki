@@ -54,4 +54,35 @@ Number of FTDI devices found: 0
 
 ### Step 3: Build the hello world example
 
+* Create a folder for making some tests:
+
+```
+$ mkdir test
+$ cd test
+```
+* Get the leds example with the following command:
+
+```
+$ apio examples -c leds
+```
+
+* Enter into the leds folder
+
+```
+$ cd leds
+$ ls
+leds_on_tb.gtkw  leds_on_tb.v  leds.pcf  leds.v
+```
+
+* Have a look at the leds.v example. Open the file with an editor (like gedit)
+
+* Edit the leds.pcf file for assigning the nandland go board leds
+
+```
+set_io LED4 99
+set_io LED3 98
+set_io LED2 97
+set_io LED1 96
+```
+
 ### Step 4: Upload the hello world example into the FPGA
