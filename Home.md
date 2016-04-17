@@ -103,3 +103,6 @@ $ apio upload
 
 # Platformio
 
+```
+$ sudo pip install -U platformio
+```
