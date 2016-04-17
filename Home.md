@@ -79,10 +79,24 @@ leds_on_tb.gtkw  leds_on_tb.v  leds.pcf  leds.v
 * Edit the leds.pcf file for assigning the nandland go board leds
 
 ```
-set_io LED4 99
-set_io LED3 98
-set_io LED2 97
-set_io LED1 96
+set_io LED0 56
+set_io LED1 57
+set_io LED2 59
+set_io LED3 60
+```
+
+**NOTE**: It is necessary to add the -P vq100 option into the SContruct file in order for it to synthesize correctly
+
+* Build the example:
+
+```
+$ apio build
 ```
 
 ### Step 4: Upload the hello world example into the FPGA
+
+Upload the bitstream into the FPGA with this command:
+
+```
+$ apio upload
+```
