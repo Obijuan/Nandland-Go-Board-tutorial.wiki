@@ -121,3 +121,19 @@ $ pio platforms install lattice_ice40
 ```
 $ pio init --board=icestick
 ```
+
+* Get the leds examples from apio
+
+```
+$ rm -r src
+$ apio examples -c leds
+$ mv leds src
+```
+
+* Build the example and upload to the FPGA board
+
+```
+$ pio run
+$ pio run --target upload
+```
+
