@@ -116,4 +116,8 @@ TODO
 ```
 $ pio platforms install lattice_ice40
 ```
+* Create a new proyect for the icestick or compatible boards
 
+```
+$ pio init --board=icestick
+```
