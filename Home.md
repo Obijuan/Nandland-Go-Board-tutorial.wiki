@@ -24,5 +24,10 @@ These subpackages allow us to perform all the apio operations: check the usb, sy
 ```
 $ apio install
 ```
+* **Install the driver**
 
+```
+$ apio install driver
+```
 
+In order to take effect, it is necesary to reboot the computer
