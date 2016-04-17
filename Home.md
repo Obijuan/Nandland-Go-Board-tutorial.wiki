@@ -4,6 +4,8 @@ TODO
 
 ## Ubuntu 15.10
 
+### Step 1: Installation
+
 * **Install apio**:
 
 ```
@@ -31,3 +33,9 @@ $ apio install driver
 ```
 
 In order to take effect, it is necesary to reboot the computer
+
+### Step 2: Checking the FPGA boards
+
+### Step 3: Build the hello world example
+
+### Step 4: Upload the hello world example into the FPGA
