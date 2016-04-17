@@ -109,6 +109,7 @@ $ apio upload
 $ sudo pip install -U platformio
 ```
 * Install platformio-fpga
+
 TODO
 
 * Configure platformio
