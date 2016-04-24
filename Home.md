@@ -54,38 +54,23 @@ Number of FTDI devices found: 0
 
 ### Step 3: Build the hello world example
 
-* Create a folder for making some tests:
+* Get the hello world leds for the go-board:
 
+```
+$ apio examples -d go-board-leds
+ Creating go-board-leds directory
+```
+
+* Enter into the go-board-leds folder
+```
+$ cd go-board-leds
 ```
 $ mkdir test
 $ cd test
 ```
 * Get the leds example with the following command:
 
-```
-$ apio examples -c leds
-```
-
-* Enter into the leds folder
-
-```
-$ cd leds
-$ ls
-leds_on_tb.gtkw  leds_on_tb.v  leds.pcf  leds.v
-```
-
-* Have a look at the leds.v example. Open the file with an editor (like gedit)
-
-* Edit the leds.pcf file for assigning the nandland go board leds
-
-```
-set_io LED0 56
-set_io LED1 57
-set_io LED2 59
-set_io LED3 60
-```
-
-**NOTE**: It is necessary to add the -P vq100 option into the SContruct file in order for it to synthesize correctly
+* Have a look at the leds.v example. Open the file with an editor
 
 * Build the example:
 
