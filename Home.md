@@ -62,13 +62,10 @@ $ apio examples -d go-board-leds
 ```
 
 * Enter into the go-board-leds folder
+
 ```
 $ cd go-board-leds
 ```
-$ mkdir test
-$ cd test
-```
-* Get the leds example with the following command:
 
 * Have a look at the leds.v example. Open the file with an editor
 
