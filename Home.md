@@ -16,7 +16,7 @@ $ sudo pip install apio
 
 ```
 $ apio --version
-apio, version 0.1.0.1
+apio, version 0.1.0.4
 ```
 
 * **Install the apio subpackages**
@@ -32,7 +32,7 @@ $ apio install
 $ apio install driver
 ```
 
-In order to take effect, it is necesary to reboot the computer
+In order to take effect, it is necessary to reboot the computer
 
 ### Step 2: Checking the FPGA boards
 
