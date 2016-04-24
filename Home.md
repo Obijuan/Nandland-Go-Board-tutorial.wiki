@@ -16,7 +16,7 @@ $ sudo pip install apio
 
 ```
 $ apio --version
-apio, version 0.1.0.4
+apio, version version 0.1.0.5
 ```
 
 * **Install the apio subpackages**
